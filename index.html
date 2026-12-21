@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta name="referrer" content="no-referrer"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#102b40"><title>Outage Trace · Pineview Water</title>
-<link rel="icon" href="/mark.svg">  <script type="module" crossorigin src="/assets/index-C4_Xx7-H.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-C183rztA.css">
+<link rel="icon" href="/mark.svg">  <script type="module" crossorigin src="/assets/index-DfNklxJt.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-CIxW-_M9.css">
 </head><body>
 <header>
  <img src="/mark.svg" alt="" width="38" height="38"><b class="brand">Pineview Water</b><span class="divider"></span><h1>Outage Trace</h1><a class="preview" href="https://experience.arcgis.com/experience/47aef3b8ab754c9284ec29a7ed793cd3/page/Home">Portal ↗</a>
@@ -22,7 +22,21 @@
  <div class="float"><button title="Fit trace" aria-label="Fit trace" data-action="fit"><i data-i="Scan"></i></button><button title="Entire network" aria-label="Entire network" data-action="extent"><i data-i="Map"></i></button><button title="My location" aria-label="My location" data-action="locate"><i data-i="LocateFixed"></i></button></div>
  </div>
  <div id="layers" class="float" hidden></div>
- <div class="legend float"><button data-action="legend" aria-label="Map legend"><i data-i="ListFilter"></i>Legend</button><div id="symbols"><span><u class="main"></u>Main</span><span><u class="valve"></u>Valve</span><span><u class="off"></u>Isolated</span><span><u class="red"></u>Likely</span><span><u class="pink"></u>Possible</span></div></div>
+ <div class="legend float">
+  <button data-action="legend" aria-controls="symbols" aria-expanded="false" aria-label="Map legend"><i data-i="ListFilter"></i>Legend</button>
+  <div id="symbols" role="group" aria-label="Map legend">
+   <span><u class="keyLine main"></u>Water main</span>
+   <span><u class="keyLine off"></u>Isolated</span>
+   <span><u class="keyLine partial"></u>Partial outage</span>
+   <span><u class="keyLine selected"></u>Selected pipe</span>
+   <span><u class="keyLine inspecting"></u>Inspecting</span>
+   <span><u class="keyLine review"></u>Unverified</span>
+   <span><u class="valve"></u>Valve</span>
+   <span><u class="closure"><svg viewBox="0 0 24 24" width="13"><path fill="white" d="M2 5L12 11L22 5V19L12 13L2 19Z"/></svg></u>Closure</span>
+   <span><u class="red"></u>Likely parcel</span>
+   <span><u class="pink"></u>Possible parcel</span>
+  </div>
+ </div>
  <aside id="panel">
   <button id="handle" aria-label="Expand or collapse plan" data-action="sheet"><span></span></button>
   <div id="searchBox"><div class="input"><i data-i="Search"></i><input aria-label="Search valves, pipes, parcels or addresses" placeholder="Valve, pipe, parcel or address" autocomplete="off" id="q" role="combobox" aria-controls="matches" aria-expanded="false"><kbd>/</kbd></div><div id="matches" role="listbox" hidden></div></div>
